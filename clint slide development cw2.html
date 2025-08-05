@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-indigo-600">My Site</a>
+            <div class="space-x-4 md:space-x-8 hidden md:flex">
+                <a href="#blog" class="text-gray-600 hover:text-indigo-600 transition duration-300">Blog</a>
+                <a href="#offers" class="text-gray-600 hover:text-indigo-600 transition duration-300">Special Offers</a>
+            </div>
+            <button id="mobile-menu-button" class="md:hidden text-gray-600 hover:text-indigo-600 focus:outline-none">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-4 6h4" />
+                </svg>
+            </button>
+        </nav>
+        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg py-2">
+            <a href="#blog" class="block px-4 py-2 text-gray-600 hover:bg-gray-100">Blog</a>
+            <a href="#offers" class="block px-4 py-2 text-gray-600 hover:bg-gray-100">Special Offers</a>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-8">
+        <!-- Blog Section -->
+        <section id="blog" class="mb-16">
+            <h1 class="text-4xl font-bold text-center text-gray-900 mb-12">Latest Blog Posts</h1>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition duration-300 p-6 animate-fadeInUp">
+                    <img src="blog 1.png" alt="Blog Post Image" class="rounded-lg mb-4 w-full h-48 object-cover">
+                    <h2 class="text-xl font-semibold text-gray-900 mb-2">Title of Blog Post One</h2>
+                    <p class="text-gray-600 mb-4">A short summary of the blog post, enticing the reader to click and learn more about the topic. This text provides a brief overview.</p>
+                    <a href="#" class="inline-block bg-indigo-600 text-white px-4 py-2 rounded-full hover:bg-indigo-700 transition duration-300 btn-hover-effect">Read More</a>
+                </div>
+                <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition duration-300 p-6 animate-fadeInUp">
+                    <img src="blog 2.png" alt="Blog Post Image" class="rounded-lg mb-4 w-full h-48 object-cover">
+                    <h2 class="text-xl font-semibold text-gray-900 mb-2">Another Great Post Title</h2>
+                    <p class="text-gray-600 mb-4">This summary gives a different perspective on the topic, making it stand out from the other posts. It captures the essence of the article.</p>
+                    <a href="#" class="inline-block bg-indigo-600 text-white px-4 py-2 rounded-full hover:bg-indigo-700 transition duration-300 btn-hover-effect">Read More</a>
+                </div>
+                <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition duration-300 p-6 animate-fadeInUp">
+                    <img src="blog 3.png" alt="Blog Post Image" class="rounded-lg mb-4 w-full h-48 object-cover">
+                    <h2 class="text-xl font-semibold text-gray-900 mb-2">Tips and Tricks for your Business</h2>
+                    <p class="text-gray-600 mb-4">Discover valuable insights and practical tips that can help you improve your operations and grow your business successfully.</p>
+                    <a href="#" class="inline-block bg-indigo-600 text-white px-4 py-2 rounded-full hover:bg-indigo-700 transition duration-300 btn-hover-effect">Read More</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Special Offers Section -->
+        <section id="offers" class="py-16 bg-indigo-50 rounded-xl">
+            <h1 class="text-4xl font-bold text-center text-indigo-800 mb-12">Special Offers</h1>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 px-4">
+                <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition duration-300 p-6 text-center border border-indigo-200 animate-fadeInUp">
+                    <img src="IMG1.jpg" alt="Special Offer 1" class="rounded-lg mb-4 w-full h-48 object-cover">
+                    <h2 class="text-2xl font-bold text-indigo-600 mb-2">30% Off Your First Purchase</h2>
+                    <p class="text-gray-600 mb-4">New customers get an exclusive discount. Don't miss this opportunity to save big on our products and services.</p>
+                    <button class="bg-indigo-500 text-white px-6 py-3 rounded-full font-semibold hover:bg-indigo-600 transition duration-300 shadow-md btn-claim">Claim Offer</button>
+                </div>
+                <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition duration-300 p-6 text-center border border-indigo-200 animate-fadeInUp">
+                    <img src="IMG2.jpg" alt="Special Offer 2" class="rounded-lg mb-4 w-full h-48 object-cover">
+                    <h2 class="text-2xl font-bold text-indigo-600 mb-2">Free Consultation</h2>
+                    <p class="text-gray-600 mb-4">Schedule a free 30-minute consultation with our experts to discuss your needs and find the best solutions.</p>
+                    <button class="bg-indigo-500 text-white px-6 py-3 rounded-full font-semibold hover:bg-indigo-600 transition duration-300 shadow-md btn-claim">Claim Offer</button>
+                </div>
+                <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition duration-300 p-6 text-center border border-indigo-200 animate-fadeInUp">
+                    <img src="IMG3.avif" alt="Special Offer 3" class="rounded-lg mb-4 w-full h-48 object-cover">
+                    <h2 class="text-2xl font-bold text-indigo-600 mb-2">Buy One Get One Free</h2>
+                    <p class="text-gray-600 mb-4">Limited time offer on select items. Grab two for the price of one and maximize your value.</p>
+                    <button class="bg-indigo-500 text-white px-6 py-3 rounded-full font-semibold hover:bg-indigo-600 transition duration-300 shadow-md btn-claim">Claim Offer</button>
+                </div>
+                <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition duration-300 p-6 text-center border border-indigo-200 animate-fadeInUp">
+                    <img src="IMG4.jpg" alt="Special Offer 4" class="rounded-lg mb-4 w-full h-48 object-cover">
+                    <h2 class="text-2xl font-bold text-indigo-600 mb-2">Exclusive Member's Discount</h2>
+                    <p class="text-gray-600 mb-4">Sign up for our newsletter to get a special discount code sent directly to your inbox every month.</p>
+                    <button class="bg-indigo-500 text-white px-6 py-3 rounded-full font-semibold hover:bg-indigo-600 transition duration-300 shadow-md btn-claim">Sign Up</button>
+                </div>
+                <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition duration-300 p-6 text-center border border-indigo-200 animate-fadeInUp">
+                    <img src="IMG5.avif" alt="Special Offer 5" class="rounded-lg mb-4 w-full h-48 object-cover">
+                    <h2 class="text-2xl font-bold text-indigo-600 mb-2">Free Shipping on All Orders</h2>
+                    <p class="text-gray-600 mb-4">For a limited time, enjoy free shipping on all purchases, no minimum required. Start shopping today!</p>
+                    <button class="bg-indigo-500 text-white px-6 py-3 rounded-full font-semibold hover:bg-indigo-600 transition duration-300 shadow-md btn-claim">Shop Now</button>
+                </div>
+                <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition duration-300 p-6 text-center border border-indigo-200 animate-fadeInUp">
+                    <img src="IMG6.jpg" alt="Special Offer 6" class="rounded-lg mb-4 w-full h-48 object-cover">
+                    <h2 class="text-2xl font-bold text-indigo-600 mb-2">Refer a Friend, Get a Bonus</h2>
+                    <p class="text-gray-600 mb-4">Share our site with your friends and you'll both receive a special bonus on your next purchase.</p>
+                    <button class="bg-indigo-500 text-white px-6 py-3 rounded-full font-semibold hover:bg-indigo-600 transition duration-300 shadow-md btn-claim">Refer Now</button>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="bg-gray-800 text-white py-8 mt-12">
+        <div class="container mx-auto text-center px-4">
+            <p>&copy; 2024 My Website. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
